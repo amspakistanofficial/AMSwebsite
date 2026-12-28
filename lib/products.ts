@@ -158,6 +158,13 @@ export const ALL_PRODUCTS: Product[] = [
         "category": "Cases"
     },
     {
+        "id": "cases-17",
+        "name": "AMS Batman Pro",
+        "image": "/products/cases/17.jpeg",
+        "description": "EATX / ATX / mATX Case\n4 Infinity Reverse Blade Fans Included\nTempered Glass Panels",
+        "category": "Cases"
+    },
+    {
         "id": "cooling-1",
         "name": "AMS A-400",
         "image": "/products/cooling/1.jpeg",
@@ -179,6 +186,13 @@ export const ALL_PRODUCTS: Product[] = [
         "category": "Cooling"
     },
     {
+        "id": "cooling-4",
+        "name": "AMS Artic Bliss LC 360X",
+        "image": "/products/cooling/4.jpeg",
+        "description": "360mm Liquid CPU Cooler\n72 CFM\nAnti Leak Technology\n1 Year Warranty",
+        "category": "Cooling"
+    },
+    {
         "id": "fans-1",
         "name": "FREEZO FAN KIT",
         "image": "/products/fans/1.png",
@@ -190,6 +204,13 @@ export const ALL_PRODUCTS: Product[] = [
         "name": "AMS Black Hawk",
         "image": "/products/gaming-chairs/1.jpeg",
         "description": "Gaming Chair\nSupports up to 100kg\nRecline Angle\nGas Lift",
+        "category": "Gaming Chairs"
+    },
+    {
+        "id": "gaming-chairs-2",
+        "name": "AMS Rynox",
+        "image": "/products/gaming-chairs/2.jpeg",
+        "description": "Gaming Chair\nErgonomic Design\n155° Recline\nHigh Density Foam\n360° Swivel\nAdjustable Armrest\nBlack and Burgundy",
         "category": "Gaming Chairs"
     },
     {
@@ -211,6 +232,20 @@ export const ALL_PRODUCTS: Product[] = [
         "name": "AMS Pixle Storm X",
         "image": "/products/monitors/1.jpeg",
         "description": "24 Inch Monitor\n165Hz\n1ms\n100% sRGB\nFreeSync\nG-Sync\n1K\nIPS Panel",
+        "category": "Monitors"
+    },
+    {
+        "id": "monitors-2",
+        "name": "AMS Lumina",
+        "image": "/products/monitors/2.jpeg",
+        "description": "34 Inch Curved Monitor\n2K UWQHD (3440 x 1440)\nNano IPS Panel\n100Hz\n1ms\n100% sRGB\n2 x HDMI + 2 x DP\nEarphone Jack",
+        "category": "Monitors"
+    },
+    {
+        "id": "monitors-3",
+        "name": "AMS Apex",
+        "image": "/products/monitors/3.jpeg",
+        "description": "34 Inch Ultrawide Monitor\n2K UWQHD (3440 x 1440)\nVA Panel\n240Hz\n1ms\n100% sRGB\n170°/170° Viewing Angle\nBack RGB Light",
         "category": "Monitors"
     },
     {
